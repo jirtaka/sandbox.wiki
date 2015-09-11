@@ -1,5 +1,5 @@
 Welcome to the sandbox wiki!
 サンドボックス Wiki へようこそ!
 
-[[サブページ1|Home/SubPage1]]
-[[サブページ2|Home/SubPage2]]
+[[サブページ1|SubPage1]]
+[[サブページ2|SubPage2]]
